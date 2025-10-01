@@ -1,0 +1,49 @@
+/* Общие стили страницы */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+}
+
+/* Кнопка выбора персонажа */
+#btn1 {
+  background-color: #ff4500;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+  margin-bottom: 30px;
+}
+
+#btn1:hover {
+  background-color: #ff6600;
+  transform: scale(1.05);
+}
+
+/* Имя персонажа */
+#resultName {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Картинка персонажа */
+#resultNameImg {
+  max-width: 300px;
+  max-height: 300px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(172, 2, 2, 0.5);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#resultNameImg:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(201, 0, 0, 0.7);
+}
